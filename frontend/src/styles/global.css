@@ -1,0 +1,127 @@
+/* VIGIL — The Sentinel Protocol — Global Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #050f18;
+  color: #e4effd;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code, pre, .mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Material Symbols */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400;
+  font-size: 20px;
+  vertical-align: middle;
+}
+
+/* Scrollbar — dark minimal */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #08151f;
+}
+::-webkit-scrollbar-thumb {
+  background: #3e4954;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7782;
+}
+
+/* Animations */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes viewTransition {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Sentinel label style utility */
+.sentinel-label {
+  font-family: 'Space Grotesk', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* No border-radius anywhere */
+*, *::before, *::after {
+  border-radius: 0 !important;
+}
+
+/* Range slider styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #08151f;
+  height: 4px;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #96c8fd;
+  cursor: pointer;
+  border: none;
+  border-radius: 0 !important;
+}
+
+/* Placeholder text */
+::placeholder {
+  color: #6b7782;
+  opacity: 0.6;
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+/* Button hover transitions */
+button {
+  transition: opacity 150ms, background 150ms;
+}
+button:hover {
+  opacity: 0.9;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(150, 200, 253, 0.2);
+  color: #e4effd;
+}

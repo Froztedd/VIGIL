@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+node_modules/
+dist/
+
+# Duplicate/extra package-lock files
+package-lock *.json
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+*.log
